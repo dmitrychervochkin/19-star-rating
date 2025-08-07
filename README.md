@@ -39,6 +39,4 @@ npm install
 npm run dev
 ```
 
-## Первая версия
-
 ![Превью](./public/preview.mov)
